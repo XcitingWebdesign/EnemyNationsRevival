@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1106" height="3264" viewBox="0 0 1106 3264" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#16181d"/>
+<text x="40" y="62" fill="#f2f2f2" font-size="38" font-weight="700">Enemy Nations: units by factory</text>
+<text x="40" y="98" fill="#9aa0a6" font-size="18.5">Under each factory: the research it needs. On each unit: steel cost and research.</text>
+<text x="40" y="124" fill="#9aa0a6" font-size="18.5">Thick border = this factory builds it cheapest. Revival 3.00.016.</text>
+<text x="40" y="186" fill="#3fae6a" font-size="28" font-weight="700">Civil</text>
+<rect x="40" y="200" width="1026" height="2" fill="#3fae6a" opacity="0.5"/>
+<text x="40" y="246" fill="#fff" font-size="23" font-weight="700">Vehicle Factory</text>
+<text x="40" y="272" fill="#7fd99a" font-size="16.5">Available from the start</text>
+<rect x="40" y="290" width="330" height="150" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="1.4"/>
+<text x="54" y="320" fill="#fff" font-size="20" font-weight="700">Crane</text>
+<text x="54" y="346" fill="#3fae6a" font-size="16.5" font-weight="700">825 steel + 85 lumber</text>
+<text x="54" y="370" fill="#c4c8ce" font-size="15.5">Builds all buildings and roads</text>
+<text x="54" y="428" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="388" y="290" width="330" height="150" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="1.4"/>
+<text x="402" y="320" fill="#fff" font-size="20" font-weight="700">Heavy Truck</text>
+<text x="402" y="346" fill="#3fae6a" font-size="16.5" font-weight="700">525 steel + 55 lumber</text>
+<text x="402" y="370" fill="#c4c8ce" font-size="15.5">Carries goods between buildings</text>
+<text x="402" y="428" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="736" y="290" width="330" height="150" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="1.4"/>
+<text x="750" y="320" fill="#fff" font-size="20" font-weight="700">Outrider</text>
+<text x="750" y="346" fill="#3fae6a" font-size="16.5" font-weight="700">180 steel + 15 lumber</text>
+<text x="750" y="370" fill="#c4c8ce" font-size="15.5">Fast hover-cycle scout, unarmed</text>
+<text x="750" y="428" fill="#7fd99a" font-size="14.5">No research needed</text>
+<text x="40" y="522" fill="#d4b43a" font-size="28" font-weight="700">Troops</text>
+<rect x="40" y="536" width="1026" height="2" fill="#d4b43a" opacity="0.5"/>
+<text x="40" y="582" fill="#fff" font-size="23" font-weight="700">Camp</text>
+<text x="40" y="608" fill="#7fd99a" font-size="16.5">Available from the start</text>
+<rect x="40" y="626" width="330" height="150" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="54" y="656" fill="#fff" font-size="20" font-weight="700">Infantry</text>
+<text x="54" y="682" fill="#d4b43a" font-size="16.5" font-weight="700">35 steel + 20 lumber</text>
+<text x="54" y="706" fill="#c4c8ce" font-size="15.5">Basic soldiers, cheap</text>
+<text x="54" y="764" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="388" y="626" width="330" height="150" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="402" y="656" fill="#fff" font-size="20" font-weight="700">Special Forces</text>
+<text x="402" y="682" fill="#d4b43a" font-size="16.5" font-weight="700">110 steel + 25 lumber</text>
+<text x="402" y="706" fill="#c4c8ce" font-size="15.5">Stronger soldiers</text>
+<text x="402" y="764" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<text x="40" y="832" fill="#fff" font-size="23" font-weight="700">Barracks</text>
+<text x="40" y="858" fill="#f0b45a" font-size="16.5">Needs: Large Buildings</text>
+<rect x="40" y="876" width="330" height="150" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="54" y="906" fill="#fff" font-size="20" font-weight="700">Infantry</text>
+<text x="54" y="932" fill="#d4b43a" font-size="16.5" font-weight="700">35 steel + 15 lumber</text>
+<text x="54" y="956" fill="#c4c8ce" font-size="15.5">Basic soldiers, cheap</text>
+<text x="54" y="1014" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="388" y="876" width="330" height="150" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="402" y="906" fill="#fff" font-size="20" font-weight="700">Special Forces</text>
+<text x="402" y="932" fill="#d4b43a" font-size="16.5" font-weight="700">110 steel + 20 lumber</text>
+<text x="402" y="956" fill="#c4c8ce" font-size="15.5">Stronger soldiers</text>
+<text x="402" y="1014" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<text x="40" y="1108" fill="#e08a2e" font-size="28" font-weight="700">Land combat</text>
+<rect x="40" y="1122" width="1026" height="2" fill="#e08a2e" opacity="0.5"/>
+<text x="40" y="1168" fill="#fff" font-size="23" font-weight="700">Weapons Factory</text>
+<text x="40" y="1194" fill="#f0b45a" font-size="16.5">Needs: Armored Vehicles, Mid-sized Buildings</text>
+<rect x="40" y="1212" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="54" y="1242" fill="#fff" font-size="20" font-weight="700">Outrider</text>
+<text x="54" y="1268" fill="#e08a2e" font-size="16.5" font-weight="700">120 steel + 10 lumber</text>
+<text x="358" y="1242" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="1292" fill="#c4c8ce" font-size="15.5">Fast hover-cycle scout, unarmed</text>
+<text x="54" y="1350" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="388" y="1212" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="1242" fill="#fff" font-size="20" font-weight="700">Spotter</text>
+<text x="402" y="1268" fill="#e08a2e" font-size="16.5" font-weight="700">240 steel + 35 lumber</text>
+<text x="402" y="1292" fill="#c4c8ce" font-size="15.5">Scout, sees far, almost unarmed</text>
+<text x="402" y="1350" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="736" y="1212" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="750" y="1242" fill="#fff" font-size="20" font-weight="700">Infantry Carrier</text>
+<text x="750" y="1268" fill="#e08a2e" font-size="16.5" font-weight="700">975 steel + 50 lumber</text>
+<text x="750" y="1292" fill="#c4c8ce" font-size="15.5">Armored, light guns, carries 5</text>
+<text x="750" y="1311" fill="#c4c8ce" font-size="15.5">infantry</text>
+<text x="750" y="1333" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="750" y="1350" fill="#f0b45a" font-size="14.5">Vehicles</text>
+<rect x="40" y="1380" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="54" y="1410" fill="#fff" font-size="20" font-weight="700">Destructor</text>
+<text x="54" y="1436" fill="#e08a2e" font-size="16.5" font-weight="700">570 steel + 80 lumber</text>
+<text x="54" y="1460" fill="#c4c8ce" font-size="15.5">Light hover tank</text>
+<text x="54" y="1518" fill="#f0b45a" font-size="14.5">Research: Armored Vehicles, Tanks</text>
+<rect x="388" y="1380" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="1410" fill="#fff" font-size="20" font-weight="700">Mortar</text>
+<text x="402" y="1436" fill="#e08a2e" font-size="16.5" font-weight="700">1038 steel + 90 lumber</text>
+<text x="402" y="1460" fill="#c4c8ce" font-size="15.5">Light artillery, fast, fragile</text>
+<text x="402" y="1518" fill="#f0b45a" font-size="14.5">Research: Fire Control, Artillery</text>
+<text x="40" y="1586" fill="#fff" font-size="23" font-weight="700">Assault Factory</text>
+<text x="40" y="1612" fill="#f0b45a" font-size="16.5">Needs: Artillery, Large Buildings</text>
+<rect x="40" y="1630" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="54" y="1660" fill="#fff" font-size="20" font-weight="700">Spotter</text>
+<text x="54" y="1686" fill="#e08a2e" font-size="16.5" font-weight="700">205 steel + 30 lumber</text>
+<text x="358" y="1660" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="1710" fill="#c4c8ce" font-size="15.5">Scout, sees far, almost unarmed</text>
+<text x="54" y="1768" fill="#7fd99a" font-size="14.5">No research needed</text>
+<rect x="388" y="1630" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="1660" fill="#fff" font-size="20" font-weight="700">Heavy Rover</text>
+<text x="402" y="1686" fill="#e08a2e" font-size="16.5" font-weight="700">1800 steel + 10 Xil</text>
+<text x="402" y="1710" fill="#c4c8ce" font-size="15.5">Fast, strong gun, very slow reload</text>
+<text x="402" y="1751" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="402" y="1768" fill="#f0b45a" font-size="14.5">Vehicles</text>
+<rect x="736" y="1630" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="750" y="1660" fill="#fff" font-size="20" font-weight="700">Infantry Carrier</text>
+<text x="750" y="1686" fill="#e08a2e" font-size="16.5" font-weight="700">250 steel + 45 lumber</text>
+<text x="1054" y="1660" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="750" y="1710" fill="#c4c8ce" font-size="15.5">Armored, light guns, carries 5</text>
+<text x="750" y="1729" fill="#c4c8ce" font-size="15.5">infantry</text>
+<text x="750" y="1751" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="750" y="1768" fill="#f0b45a" font-size="14.5">Vehicles</text>
+<rect x="40" y="1798" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="54" y="1828" fill="#fff" font-size="20" font-weight="700">Boss8800</text>
+<text x="54" y="1854" fill="#e08a2e" font-size="16.5" font-weight="700">885 steel + 100 lumber</text>
+<text x="54" y="1878" fill="#c4c8ce" font-size="15.5">Medium tank, strong gun</text>
+<text x="54" y="1919" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="54" y="1936" fill="#f0b45a" font-size="14.5">Vehicles, Tanks</text>
+<rect x="388" y="1798" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="1828" fill="#fff" font-size="20" font-weight="700">Atomizer</text>
+<text x="402" y="1854" fill="#e08a2e" font-size="16.5" font-weight="700">1350 steel + 15 Xil</text>
+<text x="402" y="1878" fill="#c4c8ce" font-size="15.5">Heavy tank, slow, huge gun</text>
+<text x="402" y="1919" fill="#f0b45a" font-size="14.5">Research: Heavy Vehicles, Armored</text>
+<text x="402" y="1936" fill="#f0b45a" font-size="14.5">Vehicles, Tanks</text>
+<rect x="736" y="1798" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="750" y="1828" fill="#fff" font-size="20" font-weight="700">Cannon</text>
+<text x="750" y="1854" fill="#e08a2e" font-size="16.5" font-weight="700">1440 steel + 120 lumber</text>
+<text x="750" y="1878" fill="#c4c8ce" font-size="15.5">Hover artillery, heavy gun</text>
+<text x="750" y="1919" fill="#f0b45a" font-size="14.5">Research: Fire Control, Large Vehicles,</text>
+<text x="750" y="1936" fill="#f0b45a" font-size="14.5">Artillery</text>
+<text x="40" y="2004" fill="#fff" font-size="23" font-weight="700">Dread Factory</text>
+<text x="40" y="2030" fill="#f0b45a" font-size="16.5">Needs: Armored Vehicles, Artillery, Advanced Military Buildings</text>
+<rect x="40" y="2048" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="54" y="2078" fill="#fff" font-size="20" font-weight="700">Heavy Rover</text>
+<text x="54" y="2104" fill="#e08a2e" font-size="16.5" font-weight="700">1650 steel + 8 Xil</text>
+<text x="358" y="2078" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="2128" fill="#c4c8ce" font-size="15.5">Fast, strong gun, very slow reload</text>
+<text x="54" y="2169" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="54" y="2186" fill="#f0b45a" font-size="14.5">Vehicles</text>
+<rect x="388" y="2048" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="402" y="2078" fill="#fff" font-size="20" font-weight="700">Boss8800</text>
+<text x="402" y="2104" fill="#e08a2e" font-size="16.5" font-weight="700">795 steel + 90 lumber</text>
+<text x="706" y="2078" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="402" y="2128" fill="#c4c8ce" font-size="15.5">Medium tank, strong gun</text>
+<text x="402" y="2169" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="402" y="2186" fill="#f0b45a" font-size="14.5">Vehicles, Tanks</text>
+<rect x="736" y="2048" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="750" y="2078" fill="#fff" font-size="20" font-weight="700">Atomizer</text>
+<text x="750" y="2104" fill="#e08a2e" font-size="16.5" font-weight="700">1215 steel + 12 Xil</text>
+<text x="1054" y="2078" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="750" y="2128" fill="#c4c8ce" font-size="15.5">Heavy tank, slow, huge gun</text>
+<text x="750" y="2169" fill="#f0b45a" font-size="14.5">Research: Heavy Vehicles, Armored</text>
+<text x="750" y="2186" fill="#f0b45a" font-size="14.5">Vehicles, Tanks</text>
+<rect x="40" y="2216" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="54" y="2246" fill="#fff" font-size="20" font-weight="700">Cannon</text>
+<text x="54" y="2272" fill="#e08a2e" font-size="16.5" font-weight="700">1296 steel + 110 lumber</text>
+<text x="358" y="2246" fill="#e08a2e" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="2296" fill="#c4c8ce" font-size="15.5">Hover artillery, heavy gun</text>
+<text x="54" y="2337" fill="#f0b45a" font-size="14.5">Research: Fire Control, Large Vehicles,</text>
+<text x="54" y="2354" fill="#f0b45a" font-size="14.5">Artillery</text>
+<rect x="388" y="2216" width="330" height="150" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="2246" fill="#fff" font-size="20" font-weight="700">Rocket Launcher</text>
+<text x="402" y="2272" fill="#e08a2e" font-size="16.5" font-weight="700">1380 steel + 22 Xil</text>
+<text x="402" y="2296" fill="#c4c8ce" font-size="15.5">Heavy artillery, strongest land</text>
+<text x="402" y="2315" fill="#c4c8ce" font-size="15.5">weapon</text>
+<text x="402" y="2337" fill="#f0b45a" font-size="14.5">Research: Fire Control, Heavy Vehicles,</text>
+<text x="402" y="2354" fill="#f0b45a" font-size="14.5">Artillery, Rockets (free)</text>
+<text x="40" y="2448" fill="#4a90e2" font-size="28" font-weight="700">Naval (needs coast, and a Seaport first)</text>
+<rect x="40" y="2462" width="1026" height="2" fill="#4a90e2" opacity="0.5"/>
+<text x="40" y="2508" fill="#fff" font-size="23" font-weight="700">Shipyard</text>
+<text x="40" y="2534" fill="#f0b45a" font-size="16.5">Needs: Mid-sized Buildings</text>
+<rect x="40" y="2552" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="54" y="2582" fill="#fff" font-size="20" font-weight="700">Cargo Ship</text>
+<text x="54" y="2608" fill="#4a90e2" font-size="16.5" font-weight="700">540 steel + 45 lumber</text>
+<text x="54" y="2632" fill="#c4c8ce" font-size="15.5">Carries goods and vehicles between</text>
+<text x="54" y="2651" fill="#c4c8ce" font-size="15.5">seaports</text>
+<text x="54" y="2690" fill="#f0b45a" font-size="14.5">Research: Motorboats, Cargo Handling</text>
+<rect x="388" y="2552" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="402" y="2582" fill="#fff" font-size="20" font-weight="700">Gunboat</text>
+<text x="402" y="2608" fill="#4a90e2" font-size="16.5" font-weight="700">600 steel + 90 lumber</text>
+<text x="402" y="2632" fill="#c4c8ce" font-size="15.5">Light warship</text>
+<text x="402" y="2690" fill="#f0b45a" font-size="14.5">Research: Motorboats</text>
+<rect x="736" y="2552" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="750" y="2582" fill="#fff" font-size="20" font-weight="700">Landing Craft</text>
+<text x="750" y="2608" fill="#4a90e2" font-size="16.5" font-weight="700">300 steel + 45 lumber</text>
+<text x="750" y="2632" fill="#c4c8ce" font-size="15.5">Carries 5 infantry or 1 vehicle</text>
+<text x="750" y="2673" fill="#f0b45a" font-size="14.5">Research: Motorboats, Landing Craft,</text>
+<text x="750" y="2690" fill="#f0b45a" font-size="14.5">Armored Vehicles</text>
+<text x="40" y="2758" fill="#fff" font-size="23" font-weight="700">Warship Factory</text>
+<text x="40" y="2784" fill="#f0b45a" font-size="16.5">Needs: Advanced Military Buildings</text>
+<rect x="40" y="2802" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="3"/>
+<text x="54" y="2832" fill="#fff" font-size="20" font-weight="700">Gunboat</text>
+<text x="54" y="2858" fill="#4a90e2" font-size="16.5" font-weight="700">480 steel + 80 lumber</text>
+<text x="358" y="2832" fill="#4a90e2" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="2882" fill="#c4c8ce" font-size="15.5">Light warship</text>
+<text x="54" y="2940" fill="#f0b45a" font-size="14.5">Research: Motorboats</text>
+<rect x="388" y="2802" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="402" y="2832" fill="#fff" font-size="20" font-weight="700">Destroyer</text>
+<text x="402" y="2858" fill="#4a90e2" font-size="16.5" font-weight="700">1950 steel + 20 Xil</text>
+<text x="402" y="2882" fill="#c4c8ce" font-size="15.5">Medium warship, strong gun</text>
+<text x="402" y="2923" fill="#f0b45a" font-size="14.5">Research: Motorboats, Fire Control,</text>
+<text x="402" y="2940" fill="#f0b45a" font-size="14.5">Armored Vehicles</text>
+<rect x="736" y="2802" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="750" y="2832" fill="#fff" font-size="20" font-weight="700">Frigate</text>
+<text x="750" y="2858" fill="#4a90e2" font-size="16.5" font-weight="700">4687 steel + 44 Xil</text>
+<text x="750" y="2882" fill="#c4c8ce" font-size="15.5">Heavy warship, strongest unit</text>
+<text x="750" y="2923" fill="#f0b45a" font-size="14.5">Research: Motorboats, Naval</text>
+<text x="750" y="2940" fill="#f0b45a" font-size="14.5">Construction, Armored Vehicles, ...</text>
+<rect x="40" y="2970" width="330" height="150" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="3"/>
+<text x="54" y="3000" fill="#fff" font-size="20" font-weight="700">Landing Craft</text>
+<text x="54" y="3026" fill="#4a90e2" font-size="16.5" font-weight="700">240 steel + 10 Xil + 40 lumber</text>
+<text x="358" y="3000" fill="#4a90e2" font-size="14.5" font-weight="700" text-anchor="end">CHEAPEST HERE</text>
+<text x="54" y="3050" fill="#c4c8ce" font-size="15.5">Carries 5 infantry or 1 vehicle</text>
+<text x="54" y="3091" fill="#f0b45a" font-size="14.5">Research: Motorboats, Landing Craft,</text>
+<text x="54" y="3108" fill="#f0b45a" font-size="14.5">Armored Vehicles</text>
+<text x="40" y="3186" fill="#7d838b" font-size="16">Not buildable anywhere: Truck (you start with it) and Marines (unused in the data).</text>
+<text x="40" y="3210" fill="#7d838b" font-size="16">Steel costs include the Revival changes: Infantry 35, Special Forces 110, artillery +20%, Frigate +25%.</text>
+</svg>
