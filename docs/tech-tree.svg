@@ -107,8 +107,8 @@
 <rect x="596" y="1116" width="300" height="118" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.6"/>
 <text x="610" y="1144" fill="#fff" font-size="19" font-weight="700">Large Buildings</text>
 <text x="884" y="1144" fill="#e08a2e" font-size="16" font-weight="700" text-anchor="end">88k</text>
-<text x="610" y="1168" fill="#c4c8ce" font-size="15.5">Large apartments + offices,</text>
-<text x="610" y="1187" fill="#c4c8ce" font-size="15.5">Assault Factory, Barracks</text>
+<text x="610" y="1168" fill="#c4c8ce" font-size="15.5">Largest office, Assault Factory,</text>
+<text x="610" y="1187" fill="#c4c8ce" font-size="15.5">Bunker</text>
 <path d="M900 1175 h32" stroke="#e08a2e" stroke-width="3"/>
 <path d="M940 1175 l-11 -7 v14 z" fill="#e08a2e"/>
 <rect x="942" y="1116" width="300" height="118" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.6"/>

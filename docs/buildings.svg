@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1106" height="3556" viewBox="0 0 1106 3556" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#16181d"/>
+<text x="40" y="62" fill="#f2f2f2" font-size="38" font-weight="700">Enemy Nations: buildings</text>
+<text x="40" y="98" fill="#9aa0a6" font-size="18.5">Cost, workers, power use, what it does, and the research it needs.</text>
+<text x="40" y="124" fill="#9aa0a6" font-size="18.5">Thick border = available from the start. Revival 3.00.016.</text>
+<text x="40" y="186" fill="#d4b43a" font-size="28" font-weight="700">Housing and offices</text>
+<rect x="40" y="200" width="1026" height="2" fill="#d4b43a" opacity="0.5"/>
+<rect x="40" y="222" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="3"/>
+<text x="54" y="252" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="54" y="278" fill="#d4b43a" font-size="16.5" font-weight="700">300 lumber</text>
+<text x="54" y="300" fill="#9aa0a6" font-size="15">uses 1 power</text>
+<text x="54" y="323" fill="#c4c8ce" font-size="15.5">Houses 100 people</text>
+<text x="54" y="378" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="222" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="3"/>
+<text x="402" y="252" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="402" y="278" fill="#d4b43a" font-size="16.5" font-weight="700">10 steel + 400 lumber</text>
+<text x="402" y="300" fill="#9aa0a6" font-size="15">uses 1 power</text>
+<text x="402" y="323" fill="#c4c8ce" font-size="15.5">Houses 150 people</text>
+<text x="402" y="378" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="222" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="750" y="252" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="750" y="278" fill="#d4b43a" font-size="16.5" font-weight="700">10 steel + 450 lumber</text>
+<text x="750" y="300" fill="#9aa0a6" font-size="15">uses 2 power</text>
+<text x="750" y="323" fill="#c4c8ce" font-size="15.5">Houses 300 people</text>
+<text x="750" y="378" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="40" y="408" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="54" y="438" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="54" y="464" fill="#d4b43a" font-size="16.5" font-weight="700">20 steel + 650 lumber</text>
+<text x="54" y="486" fill="#9aa0a6" font-size="15">uses 2 power</text>
+<text x="54" y="509" fill="#c4c8ce" font-size="15.5">Houses 500 people</text>
+<text x="54" y="564" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="388" y="408" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="402" y="438" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="402" y="464" fill="#d4b43a" font-size="16.5" font-weight="700">30 steel + 700 lumber</text>
+<text x="402" y="486" fill="#9aa0a6" font-size="15">uses 2 power</text>
+<text x="402" y="509" fill="#c4c8ce" font-size="15.5">Houses 800 people</text>
+<text x="402" y="564" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="736" y="408" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="750" y="438" fill="#fff" font-size="20" font-weight="700">Apartment</text>
+<text x="750" y="464" fill="#d4b43a" font-size="16.5" font-weight="700">60 steel + 850 lumber</text>
+<text x="750" y="486" fill="#9aa0a6" font-size="15">uses 4 power</text>
+<text x="750" y="509" fill="#c4c8ce" font-size="15.5">Houses 1000 people</text>
+<text x="750" y="564" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="40" y="594" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="3"/>
+<text x="54" y="624" fill="#fff" font-size="20" font-weight="700">Office Building</text>
+<text x="54" y="650" fill="#d4b43a" font-size="16.5" font-weight="700">350 lumber</text>
+<text x="54" y="672" fill="#9aa0a6" font-size="15">uses 3 power</text>
+<text x="54" y="695" fill="#c4c8ce" font-size="15.5">Room for 100 office workers</text>
+<text x="54" y="750" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="594" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="3"/>
+<text x="402" y="624" fill="#fff" font-size="20" font-weight="700">Office Building</text>
+<text x="402" y="650" fill="#d4b43a" font-size="16.5" font-weight="700">20 steel + 450 lumber</text>
+<text x="402" y="672" fill="#9aa0a6" font-size="15">uses 3 power</text>
+<text x="402" y="695" fill="#c4c8ce" font-size="15.5">Room for 200 office workers</text>
+<text x="402" y="750" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="594" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="750" y="624" fill="#fff" font-size="20" font-weight="700">Office Building</text>
+<text x="750" y="650" fill="#d4b43a" font-size="16.5" font-weight="700">30 steel + 670 lumber</text>
+<text x="750" y="672" fill="#9aa0a6" font-size="15">uses 3 power</text>
+<text x="750" y="695" fill="#c4c8ce" font-size="15.5">Room for 400 office workers</text>
+<text x="750" y="750" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="40" y="780" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="54" y="810" fill="#fff" font-size="20" font-weight="700">Office Building</text>
+<text x="54" y="836" fill="#d4b43a" font-size="16.5" font-weight="700">45 steel + 700 lumber</text>
+<text x="54" y="858" fill="#9aa0a6" font-size="15">uses 3 power</text>
+<text x="54" y="881" fill="#c4c8ce" font-size="15.5">Room for 600 office workers</text>
+<text x="54" y="936" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="388" y="780" width="330" height="168" rx="10" fill="#22252c" stroke="#d4b43a" stroke-width="1.4"/>
+<text x="402" y="810" fill="#fff" font-size="20" font-weight="700">Office Building</text>
+<text x="402" y="836" fill="#d4b43a" font-size="16.5" font-weight="700">70 steel + 850 lumber</text>
+<text x="402" y="858" fill="#9aa0a6" font-size="15">uses 6 power</text>
+<text x="402" y="881" fill="#c4c8ce" font-size="15.5">Room for 700 office workers</text>
+<text x="402" y="936" fill="#f0b45a" font-size="14.5">Research: Large Buildings</text>
+<text x="40" y="1018" fill="#3fae6a" font-size="28" font-weight="700">Raw materials</text>
+<rect x="40" y="1032" width="1026" height="2" fill="#3fae6a" opacity="0.5"/>
+<rect x="40" y="1054" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="3"/>
+<text x="54" y="1084" fill="#fff" font-size="20" font-weight="700">Farm</text>
+<text x="54" y="1110" fill="#3fae6a" font-size="16.5" font-weight="700">450 lumber</text>
+<text x="54" y="1132" fill="#9aa0a6" font-size="15">4 workers · uses 1 power</text>
+<text x="54" y="1155" fill="#c4c8ce" font-size="15.5">Grows food for your people</text>
+<text x="54" y="1210" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="1054" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="3"/>
+<text x="402" y="1084" fill="#fff" font-size="20" font-weight="700">Lumber Mill</text>
+<text x="402" y="1110" fill="#3fae6a" font-size="16.5" font-weight="700">450 lumber</text>
+<text x="402" y="1132" fill="#9aa0a6" font-size="15">6 workers · uses 3 power</text>
+<text x="402" y="1155" fill="#c4c8ce" font-size="15.5">Turns nearby forest into lumber.</text>
+<text x="402" y="1174" fill="#c4c8ce" font-size="15.5">Place next to trees</text>
+<text x="402" y="1210" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="1054" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="3"/>
+<text x="750" y="1084" fill="#fff" font-size="20" font-weight="700">Oil Well</text>
+<text x="750" y="1110" fill="#3fae6a" font-size="16.5" font-weight="700">50 steel + 250 lumber</text>
+<text x="750" y="1132" fill="#9aa0a6" font-size="15">2 workers · uses 1 power</text>
+<text x="750" y="1155" fill="#c4c8ce" font-size="15.5">Pumps oil. Place on an oil field</text>
+<text x="750" y="1210" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="40" y="1240" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="3"/>
+<text x="54" y="1270" fill="#fff" font-size="20" font-weight="700">Coal Mine</text>
+<text x="54" y="1296" fill="#3fae6a" font-size="16.5" font-weight="700">10 steel + 500 lumber</text>
+<text x="54" y="1318" fill="#9aa0a6" font-size="15">8 workers · uses 2 power</text>
+<text x="54" y="1341" fill="#c4c8ce" font-size="15.5">Digs coal for the smelter and coal</text>
+<text x="54" y="1360" fill="#c4c8ce" font-size="15.5">power</text>
+<text x="54" y="1396" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="1240" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="3"/>
+<text x="402" y="1270" fill="#fff" font-size="20" font-weight="700">Iron Mine</text>
+<text x="402" y="1296" fill="#3fae6a" font-size="16.5" font-weight="700">50 steel + 550 lumber</text>
+<text x="402" y="1318" fill="#9aa0a6" font-size="15">8 workers · uses 2 power</text>
+<text x="402" y="1341" fill="#c4c8ce" font-size="15.5">Digs iron for the smelter</text>
+<text x="402" y="1396" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="1240" width="330" height="168" rx="10" fill="#22252c" stroke="#3fae6a" stroke-width="1.4"/>
+<text x="750" y="1270" fill="#fff" font-size="20" font-weight="700">Xilitium Mine</text>
+<text x="750" y="1296" fill="#3fae6a" font-size="16.5" font-weight="700">150 steel + 650 lumber</text>
+<text x="750" y="1318" fill="#9aa0a6" font-size="15">16 workers · uses 2 power</text>
+<text x="750" y="1341" fill="#c4c8ce" font-size="15.5">Digs Xilitium, used by the heavy</text>
+<text x="750" y="1360" fill="#c4c8ce" font-size="15.5">units</text>
+<text x="750" y="1396" fill="#f0b45a" font-size="14.5">Research: Xilitium</text>
+<text x="40" y="1478" fill="#9b6bd6" font-size="28" font-weight="700">Processing and power</text>
+<rect x="40" y="1492" width="1026" height="2" fill="#9b6bd6" opacity="0.5"/>
+<rect x="40" y="1514" width="330" height="168" rx="10" fill="#22252c" stroke="#9b6bd6" stroke-width="3"/>
+<text x="54" y="1544" fill="#fff" font-size="20" font-weight="700">Smelter</text>
+<text x="54" y="1570" fill="#9b6bd6" font-size="16.5" font-weight="700">80 steel + 600 lumber</text>
+<text x="54" y="1592" fill="#9aa0a6" font-size="15">12 workers · uses 14 power</text>
+<text x="54" y="1615" fill="#c4c8ce" font-size="15.5">Every cycle: 210 coal + 180 iron =</text>
+<text x="54" y="1634" fill="#c4c8ce" font-size="15.5">160 steel</text>
+<text x="54" y="1670" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="1514" width="330" height="168" rx="10" fill="#22252c" stroke="#9b6bd6" stroke-width="3"/>
+<text x="402" y="1544" fill="#fff" font-size="20" font-weight="700">Refinery</text>
+<text x="402" y="1570" fill="#9b6bd6" font-size="16.5" font-weight="700">150 steel + 250 lumber</text>
+<text x="402" y="1592" fill="#9aa0a6" font-size="15">16 workers · uses 4 power</text>
+<text x="402" y="1615" fill="#c4c8ce" font-size="15.5">Every cycle: 12 oil = 9 gasoline</text>
+<text x="402" y="1634" fill="#c4c8ce" font-size="15.5">(vehicle fuel)</text>
+<text x="402" y="1670" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="1514" width="330" height="168" rx="10" fill="#22252c" stroke="#9b6bd6" stroke-width="3"/>
+<text x="750" y="1544" fill="#fff" font-size="20" font-weight="700">Coal Power Plant</text>
+<text x="750" y="1570" fill="#9b6bd6" font-size="16.5" font-weight="700">100 steel + 450 lumber</text>
+<text x="750" y="1592" fill="#9aa0a6" font-size="15">8 workers</text>
+<text x="750" y="1615" fill="#c4c8ce" font-size="15.5">Makes 30 power. Burns coal</text>
+<text x="750" y="1670" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="40" y="1700" width="330" height="168" rx="10" fill="#22252c" stroke="#9b6bd6" stroke-width="1.4"/>
+<text x="54" y="1730" fill="#fff" font-size="20" font-weight="700">Oil Power Plant</text>
+<text x="54" y="1756" fill="#9b6bd6" font-size="16.5" font-weight="700">200 steel + 550 lumber</text>
+<text x="54" y="1778" fill="#9aa0a6" font-size="15">16 workers</text>
+<text x="54" y="1801" fill="#c4c8ce" font-size="15.5">Makes 60 power. Burns oil</text>
+<text x="54" y="1839" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings, Gas</text>
+<text x="54" y="1856" fill="#f0b45a" font-size="14.5">Turbines</text>
+<rect x="388" y="1700" width="330" height="168" rx="10" fill="#22252c" stroke="#9b6bd6" stroke-width="1.4"/>
+<text x="402" y="1730" fill="#fff" font-size="20" font-weight="700">Nuclear Power Plant</text>
+<text x="402" y="1756" fill="#9b6bd6" font-size="16.5" font-weight="700">600 steel + 700 lumber</text>
+<text x="402" y="1778" fill="#9aa0a6" font-size="15">32 workers</text>
+<text x="402" y="1801" fill="#c4c8ce" font-size="15.5">Makes 120 power. Needs no fuel</text>
+<text x="402" y="1856" fill="#f0b45a" font-size="14.5">Research: Large Buildings, Nuclear Power</text>
+<text x="40" y="1938" fill="#e08a2e" font-size="28" font-weight="700">Factories</text>
+<rect x="40" y="1952" width="1026" height="2" fill="#e08a2e" opacity="0.5"/>
+<rect x="40" y="1974" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="54" y="2004" fill="#fff" font-size="20" font-weight="700">Vehicle Factory</text>
+<text x="54" y="2030" fill="#e08a2e" font-size="16.5" font-weight="700">20 steel + 140 lumber</text>
+<text x="54" y="2052" fill="#9aa0a6" font-size="15">18 workers · uses 8 power</text>
+<text x="54" y="2075" fill="#c4c8ce" font-size="15.5">Crane, Heavy Truck, Outrider</text>
+<text x="54" y="2130" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="1974" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="3"/>
+<text x="402" y="2004" fill="#fff" font-size="20" font-weight="700">Camp</text>
+<text x="402" y="2030" fill="#e08a2e" font-size="16.5" font-weight="700">450 steel + 400 lumber</text>
+<text x="402" y="2052" fill="#9aa0a6" font-size="15">15 workers · uses 5 power</text>
+<text x="402" y="2075" fill="#c4c8ce" font-size="15.5">Trains Infantry and Special Forces.</text>
+<text x="402" y="2094" fill="#c4c8ce" font-size="15.5">Can shoot</text>
+<text x="402" y="2130" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="736" y="1974" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="750" y="2004" fill="#fff" font-size="20" font-weight="700">Weapons Factory</text>
+<text x="750" y="2030" fill="#e08a2e" font-size="16.5" font-weight="700">750 steel + 400 lumber</text>
+<text x="750" y="2052" fill="#9aa0a6" font-size="15">18 workers · uses 8 power</text>
+<text x="750" y="2075" fill="#c4c8ce" font-size="15.5">Outrider, Spotter, Infantry Carrier,</text>
+<text x="750" y="2094" fill="#c4c8ce" font-size="15.5">Destructor, Mortar</text>
+<text x="750" y="2113" fill="#f0b45a" font-size="14.5">Research: Armored Vehicles, Mid-sized</text>
+<text x="750" y="2130" fill="#f0b45a" font-size="14.5">Buildings</text>
+<rect x="40" y="2160" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="54" y="2190" fill="#fff" font-size="20" font-weight="700">Assault Factory</text>
+<text x="54" y="2216" fill="#e08a2e" font-size="16.5" font-weight="700">900 steel + 350 lumber</text>
+<text x="54" y="2238" fill="#9aa0a6" font-size="15">72 workers · uses 16 power</text>
+<text x="54" y="2261" fill="#c4c8ce" font-size="15.5">Spotter, Heavy Rover, Infantry</text>
+<text x="54" y="2280" fill="#c4c8ce" font-size="15.5">Carrier, Boss8800, Atomizer, Cannon</text>
+<text x="54" y="2316" fill="#f0b45a" font-size="14.5">Research: Artillery, Large Buildings</text>
+<rect x="388" y="2160" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="402" y="2190" fill="#fff" font-size="20" font-weight="700">Dread Factory</text>
+<text x="402" y="2216" fill="#e08a2e" font-size="16.5" font-weight="700">1300 steel + 300 lumber</text>
+<text x="402" y="2238" fill="#9aa0a6" font-size="15">96 workers · uses 46 power</text>
+<text x="402" y="2261" fill="#c4c8ce" font-size="15.5">Heavy Rover, Boss8800, Atomizer,</text>
+<text x="402" y="2280" fill="#c4c8ce" font-size="15.5">Cannon, Rocket Launcher</text>
+<text x="402" y="2299" fill="#f0b45a" font-size="14.5">Research: Armored Vehicles, Artillery,</text>
+<text x="402" y="2316" fill="#f0b45a" font-size="14.5">Adv. Military Buildings</text>
+<rect x="736" y="2160" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="750" y="2190" fill="#fff" font-size="20" font-weight="700">Shipyard</text>
+<text x="750" y="2216" fill="#e08a2e" font-size="16.5" font-weight="700">60 steel + 250 lumber</text>
+<text x="750" y="2238" fill="#9aa0a6" font-size="15">38 workers · uses 12 power</text>
+<text x="750" y="2261" fill="#c4c8ce" font-size="15.5">Cargo Ship, Gunboat, Landing Craft.</text>
+<text x="750" y="2280" fill="#c4c8ce" font-size="15.5">Repairs ships</text>
+<text x="750" y="2316" fill="#f0b45a" font-size="14.5">Research: Mid-sized Buildings</text>
+<rect x="40" y="2346" width="330" height="168" rx="10" fill="#22252c" stroke="#e08a2e" stroke-width="1.4"/>
+<text x="54" y="2376" fill="#fff" font-size="20" font-weight="700">Warship Factory</text>
+<text x="54" y="2402" fill="#e08a2e" font-size="16.5" font-weight="700">120 steel + 550 lumber</text>
+<text x="54" y="2424" fill="#9aa0a6" font-size="15">82 workers · uses 30 power</text>
+<text x="54" y="2447" fill="#c4c8ce" font-size="15.5">Gunboat, Destroyer, Frigate, Landing</text>
+<text x="54" y="2466" fill="#c4c8ce" font-size="15.5">Craft. Repairs ships</text>
+<text x="54" y="2502" fill="#f0b45a" font-size="14.5">Research: Adv. Military Buildings</text>
+<text x="40" y="2584" fill="#d64545" font-size="28" font-weight="700">Defense and command</text>
+<rect x="40" y="2598" width="1026" height="2" fill="#d64545" opacity="0.5"/>
+<rect x="40" y="2620" width="330" height="168" rx="10" fill="#22252c" stroke="#d64545" stroke-width="1.4"/>
+<text x="54" y="2650" fill="#fff" font-size="20" font-weight="700">Command Center</text>
+<text x="54" y="2676" fill="#d64545" font-size="16.5" font-weight="700">450 steel + 300 lumber</text>
+<text x="54" y="2698" fill="#9aa0a6" font-size="15">18 workers · uses 6 power</text>
+<text x="54" y="2721" fill="#c4c8ce" font-size="15.5">Needed to control advanced units and</text>
+<text x="54" y="2740" fill="#c4c8ce" font-size="15.5">for advanced research</text>
+<text x="54" y="2776" fill="#f0b45a" font-size="14.5">Research: Fire Control</text>
+<rect x="388" y="2620" width="330" height="168" rx="10" fill="#22252c" stroke="#d64545" stroke-width="1.4"/>
+<text x="402" y="2650" fill="#fff" font-size="20" font-weight="700">Pillbox</text>
+<text x="402" y="2676" fill="#d64545" font-size="16.5" font-weight="700">550 steel + 200 lumber</text>
+<text x="402" y="2698" fill="#9aa0a6" font-size="15">8 workers · uses 4 power</text>
+<text x="402" y="2721" fill="#c4c8ce" font-size="15.5">Small gun post, thick walls</text>
+<text x="402" y="2759" fill="#f0b45a" font-size="14.5">Research: Fire Control, Mid-sized</text>
+<text x="402" y="2776" fill="#f0b45a" font-size="14.5">Buildings, Fortifications</text>
+<rect x="736" y="2620" width="330" height="168" rx="10" fill="#22252c" stroke="#d64545" stroke-width="1.4"/>
+<text x="750" y="2650" fill="#fff" font-size="20" font-weight="700">Bunker</text>
+<text x="750" y="2676" fill="#d64545" font-size="16.5" font-weight="700">1100 steel + 150 lumber</text>
+<text x="750" y="2698" fill="#9aa0a6" font-size="15">24 workers · uses 18 power</text>
+<text x="750" y="2721" fill="#c4c8ce" font-size="15.5">Medium gun, direct and indirect fire</text>
+<text x="750" y="2759" fill="#f0b45a" font-size="14.5">Research: Fire Control, Large Vehicles,</text>
+<text x="750" y="2776" fill="#f0b45a" font-size="14.5">Large Buildings, Fortifications</text>
+<rect x="40" y="2806" width="330" height="168" rx="10" fill="#22252c" stroke="#d64545" stroke-width="1.4"/>
+<text x="54" y="2836" fill="#fff" font-size="20" font-weight="700">Fort</text>
+<text x="54" y="2862" fill="#d64545" font-size="16.5" font-weight="700">1600 steel + 650 lumber</text>
+<text x="54" y="2884" fill="#9aa0a6" font-size="15">64 workers · uses 40 power</text>
+<text x="54" y="2907" fill="#c4c8ce" font-size="15.5">Heavy gun, very hard to destroy</text>
+<text x="54" y="2945" fill="#f0b45a" font-size="14.5">Research: Fire Control, Heavy Vehicles,</text>
+<text x="54" y="2962" fill="#f0b45a" font-size="14.5">Adv. Military Buildings, Fortifications</text>
+<text x="40" y="3044" fill="#4a90e2" font-size="28" font-weight="700">Support</text>
+<rect x="40" y="3058" width="1026" height="2" fill="#4a90e2" opacity="0.5"/>
+<rect x="40" y="3080" width="330" height="168" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="3"/>
+<text x="54" y="3110" fill="#fff" font-size="20" font-weight="700">Research Institute</text>
+<text x="54" y="3136" fill="#4a90e2" font-size="16.5" font-weight="700">900 steel + 300 lumber</text>
+<text x="54" y="3158" fill="#9aa0a6" font-size="15">15 workers · uses 4 power</text>
+<text x="54" y="3181" fill="#c4c8ce" font-size="15.5">Runs research (see the research</text>
+<text x="54" y="3200" fill="#c4c8ce" font-size="15.5">chart)</text>
+<text x="54" y="3236" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="388" y="3080" width="330" height="168" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="402" y="3110" fill="#fff" font-size="20" font-weight="700">Repair Facility</text>
+<text x="402" y="3136" fill="#4a90e2" font-size="16.5" font-weight="700">1000 steel + 500 lumber</text>
+<text x="402" y="3158" fill="#9aa0a6" font-size="15">20 workers · uses 38 power</text>
+<text x="402" y="3181" fill="#c4c8ce" font-size="15.5">Repairs land vehicles</text>
+<text x="402" y="3219" fill="#f0b45a" font-size="14.5">Research: Large Vehicles, Armored</text>
+<text x="402" y="3236" fill="#f0b45a" font-size="14.5">Vehicles, Artillery, Mid-sized Buildings</text>
+<rect x="736" y="3080" width="330" height="168" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="3"/>
+<text x="750" y="3110" fill="#fff" font-size="20" font-weight="700">Warehouse</text>
+<text x="750" y="3136" fill="#4a90e2" font-size="16.5" font-weight="700">80 lumber</text>
+<text x="750" y="3158" fill="#9aa0a6" font-size="15">2 workers · uses 2 power</text>
+<text x="750" y="3181" fill="#c4c8ce" font-size="15.5">Stores extra materials</text>
+<text x="750" y="3236" fill="#7fd99a" font-size="14.5" font-weight="700">Available from the start</text>
+<rect x="40" y="3266" width="330" height="168" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="54" y="3296" fill="#fff" font-size="20" font-weight="700">Seaport</text>
+<text x="54" y="3322" fill="#4a90e2" font-size="16.5" font-weight="700">80 steel + 140 lumber</text>
+<text x="54" y="3344" fill="#9aa0a6" font-size="15">60 workers · uses 16 power</text>
+<text x="54" y="3367" fill="#c4c8ce" font-size="15.5">Where ships load and unload. Can</text>
+<text x="54" y="3386" fill="#c4c8ce" font-size="15.5">shoot</text>
+<text x="54" y="3422" fill="#f0b45a" font-size="14.5">Research: Sailboats</text>
+<rect x="388" y="3266" width="330" height="168" rx="10" fill="#22252c" stroke="#4a90e2" stroke-width="1.4"/>
+<text x="402" y="3296" fill="#fff" font-size="20" font-weight="700">Embassy</text>
+<text x="402" y="3322" fill="#4a90e2" font-size="16.5" font-weight="700">50 steel + 400 lumber</text>
+<text x="402" y="3344" fill="#9aa0a6" font-size="15">6 workers · uses 2 power</text>
+<text x="402" y="3367" fill="#c4c8ce" font-size="15.5">Built for another human player so you</text>
+<text x="402" y="3386" fill="#c4c8ce" font-size="15.5">can talk to them</text>
+<text x="402" y="3422" fill="#f0b45a" font-size="14.5">Research: Radio</text>
+<text x="40" y="3478" fill="#7d838b" font-size="16">Not shown: the Barracks and the two largest apartments and the largest office. They are in the data</text>
+<text x="40" y="3502" fill="#7d838b" font-size="16">but hidden from the build menu in this version. Costs and outputs are the values in units.rif.</text>
+</svg>

@@ -12,6 +12,12 @@ Which factory builds which unit, with steel cost and the research each one needs
 
 (Vector version: [docs/units-by-factory.svg](docs/units-by-factory.svg))
 
+All buildings the player can place, with cost, workers, power use and the research each one needs:
+
+![Buildings](docs/buildings.png)
+
+(Vector version: [docs/buildings.svg](docs/buildings.svg))
+
 **How it works:** research runs in the Research Institute. A topic only shows up in the list once its *prerequisite topics* are discovered and its *required buildings* exist. "Unlocks" = buildings and vehicles that cannot be built without this topic (they may need other topics too). Topics without unlocks give an upgrade instead; the "After discovery" text says what.
 
 In the tutorial (Training Grounds) a topic also only appears from a certain mission on ("Tutorial mission").
